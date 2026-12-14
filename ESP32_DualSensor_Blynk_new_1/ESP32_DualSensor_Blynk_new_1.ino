@@ -1,7 +1,7 @@
 // 1. Data dari Blynk Console (ganti dengan milik Anda)
-#define BLYNK_TEMPLATE_ID "TMPL6YnqbxyGn"
+#define BLYNK_TEMPLATE_ID "TEMPLATE_ID_ANDA"
 #define BLYNK_TEMPLATE_NAME "Dual Sensor Magnet"
-#define BLYNK_AUTH_TOKEN "4-WopHQVvHIcrZ1X2huKHTRL2KEJQ8Y1"
+#define BLYNK_AUTH_TOKEN "AUTH_TOKEN_ANDA"
 
 #include <WiFi.h>
 #include <BlynkSimpleEsp32.h>
